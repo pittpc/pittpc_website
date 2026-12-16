@@ -19,7 +19,7 @@ WHAT IS IN HERE
   index.html                   the whole page
   contact.php                  receives the contact form and emails it
   contact.local.example.php    copy to contact.local.php and fill in the mail server
-  libs/PHPMailer/              PHPMailer 7.1.1, used by contact.php (the same
+  libs/PHPMailer/              PHPMailer 7.5.0, used by contact.php (the same
                                copy as on itflow.org)
   favicon.ico                  browser tab icon (old browsers)
   assets/css/site.css          all styling; colours and sizes are at the top
