@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="PittPC">
+<title>PittPC</title>
+<g transform="translate(0.00 0.00) scale(1.00000)">
+  <clipPath id="t"><rect width="512" height="512" rx="116"/></clipPath>
+  <rect width="512" height="512" rx="116" fill="#FFC800"/>
+  <g clip-path="url(#t)">
+    <path d="M-24.0,324.0 H0.0 Q64.0,324.0 128.0,108.0 Q192.0,312.0 256.0,312.0 Q320.0,312.0 384.0,108.0 Q448.0,324.0 512.0,324.0 H536.0" fill="none" stroke-width="20" stroke-linejoin="round" stroke-linecap="butt" stroke="#101010"/>
+    <path d="M85.3,228.0 V339.3" fill="none" stroke-width="11" stroke="#101010"/>
+    <path d="M170.7,221.3 V335.3" fill="none" stroke-width="11" stroke="#101010"/>
+    <path d="M341.3,221.3 V335.3" fill="none" stroke-width="11" stroke="#101010"/>
+    <path d="M426.7,228.0 V339.3" fill="none" stroke-width="11" stroke="#101010"/>
+    <path d="M-30,349.0 Q256.0,319.0 542,349.0" fill="none" stroke-width="30" stroke="#101010"/>
+    <rect x="111.0" y="86" width="34" height="251.0" fill="#101010"/>
+    <rect x="99.0" y="78" width="58" height="16" rx="3" fill="#101010"/>
+    <rect x="99.0" y="337.0" width="58" height="185.0" fill="#101010"/>
+    <rect x="367.0" y="86" width="34" height="251.0" fill="#101010"/>
+    <rect x="355.0" y="78" width="58" height="16" rx="3" fill="#101010"/>
+    <rect x="355.0" y="337.0" width="58" height="185.0" fill="#101010"/>
+  </g>
+</g>
+</svg>
